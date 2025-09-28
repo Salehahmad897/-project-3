@@ -1,0 +1,531 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.a-logo-nav {
+    color: green;
+    border-right: 2px solid green;
+    padding: 5px;
+}
+
+.btn-nav {
+    margin-right: 5px;
+
+}
+
+.btn-modal {
+    width: 100%;
+}
+
+.nav-list:focus {
+    border: 2px solid green;
+    border-radius: 3px;
+}
+
+.btn-close-modal {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    border: none;
+    background-color: transparent;
+    font-size: 1.5rem;
+
+}
+
+
+
+/* ******* slider ******* */
+.carousel {
+    width: 100%;
+    height: 91.56vh;
+}
+
+.carousel-inner {
+    height: 100%;
+}
+
+.carousel-item {
+    height: 100%;
+}
+
+.carousel-item img {
+    width: 100%;
+    height: 100%;
+
+}
+
+.carousel-caption {
+    top: 50%;
+    transform: translateY(-20%);
+    height: 100%;
+}
+
+.text-box {
+    width: 70vw;
+
+
+}
+
+.carousel-item img {
+
+    height: 100vh;
+}
+
+
+
+.text-box1 {
+
+    background-color: rgb(225, 222, 222);
+    border-radius: 10px;
+
+}
+
+.text-box1 h1 {
+    color: rgb(96, 150, 96);
+}
+
+.text-box1 .btn-success:hover {
+    background-color: rgb(96, 150, 96);
+
+    border-color: green;
+}
+
+.accordion-button {
+    color: green;
+}
+
+
+
+/* ****** translate section ***** */
+
+.translate {
+    padding: 30px;
+}
+
+.input {
+    margin-top: 10px;
+    width: 100%;
+    height: 80px;
+}
+
+/* **** picture section ***** */
+.div-pic {
+    width: 100%;
+    height: 400px;
+    background-image: url(./images/hamburger.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+
+    overflow: hidden;
+    position: relative;
+}
+
+
+/* ****** cards section **** */
+.text-box2 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    background-color: rgb(196, 195, 195);
+}
+
+.text-dic {
+    text-align: start;
+}
+
+.card1 {
+    width: 20rem;
+    height: 450px;
+    display: flex;
+    flex-direction: column;
+    border: none;
+    border-radius: 5px;
+    position: relative;
+}
+
+.card1::after {
+    position: absolute;
+    content: "";
+    width: 0%;
+    height: 0%;
+    top: 0;
+    left: 0;
+    background-color: rgb(169, 176, 169);
+    opacity: 0;
+    border-radius: 8px;
+    transition: width 2s ease, height 2s ease;
+
+}
+
+.card1:hover::after {
+    width: 100%;
+    height: 100%;
+    opacity: 0.2;
+}
+
+.card1::before {
+    position: absolute;
+    content: "";
+    width: 0%;
+    height: 0%;
+    bottom: 0;
+    right: 0;
+    background-color: rgb(169, 176, 169);
+    opacity: 0;
+    border-radius: 8px;
+    transition: width 2s ease, height 2s ease;
+
+}
+
+.card1:hover::before {
+    width: 100%;
+    height: 100%;
+    opacity: 0.3;
+}
+
+.card-img-top {
+    height: 250px;
+    width: 90%;
+    border-top-left-radius: 5px;
+    border-top-right-radius: 5px;
+    margin: auto;
+}
+
+.card-text {
+    flex-grow: 1;
+}
+
+.card-body h5 {
+    color: green;
+}
+
+
+/* ******* card person section ***** */
+
+.persons {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    background-color: rgb(196, 195, 195);
+
+}
+
+.card-person {
+    width: 20%;
+    height: 300px;
+    border-radius: 10px;
+    transition: transform 0.2s;
+    position: relative;
+}
+
+.card-person .img-person {
+    width: 100%;
+    height: 100%;
+    border-radius: 10px;
+}
+
+.person-info {
+    width: 100%;
+    height: 300px;
+    border-radius: 10px;
+    background-color: black;
+    opacity: 0.5;
+    padding: 10px;
+    position: absolute;
+    top: 0.1%;
+
+}
+
+.card-person:hover {
+    transform: scale(0.95);
+}
+
+.person-info img {
+    margin-top: 60px;
+
+}
+
+.person-info h5,
+.person-info p {
+    color: white;
+    margin: 0;
+    padding: 0;
+}
+
+
+/* ******restaurant news ***** */
+
+.restaurant-news {
+    background-color: rgb(196, 195, 195);
+    padding-bottom: 50px;
+
+}
+
+.restaurant-news h1 {
+    color: green;
+    text-align: center;
+    padding: 50px 0 50px 0;
+}
+
+
+.card-news1 {
+    width: 80vw;
+    height: auto;
+    margin: auto;
+}
+
+.p-border {
+    width: 150px;
+    border-bottom: 2px solid green;
+    padding-bottom: 10px;
+}
+
+.card-news1 img {
+    clip-path: polygon(0 0, 100% 0, 100% 100%, 20% 100%);
+    position: relative;
+
+    height: 100%;
+    transition: transform 0.2s;
+}
+
+.card-news1 img:hover {
+    transform: scale(0.95);
+}
+
+.card-news1 .img-news2 {
+    clip-path: polygon(0 0, 100% 0, 80% 100%, 0 100%);
+    position: relative;
+}
+
+/* ***** social cards **** */
+.social-card {
+    width: 90vw;
+    margin: auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    margin-top: 60px;
+
+}
+
+.social {
+    width: 15%;
+    border: 1px solid black;
+    border-radius: 5px;
+    background-color: white;
+    text-align: center;
+    padding: 10px;
+    transition: transform 0.2s;
+}
+.social:hover {
+    transform: scale(0.95);
+}
+
+.social img {
+    padding: 10px 0 10px 0;
+}
+
+.social h5 {
+    font-style: italic;
+}
+
+
+
+/* ****** footer *****  */
+
+footer {
+    padding: 70px 0;
+    background-color: rgb(79, 79, 79);
+    height: auto;
+    display: block;
+}
+
+.footer-img {
+    max-width: 100vw;
+    margin: auto;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    border-top: 0.5px solid white;
+    border-bottom: 0.5px solid white;
+    padding: 20px 0;
+}
+
+.one span {
+    color: white;
+    font-style: italic;
+    font-weight: 600;
+}
+
+.footer-contact {
+    max-width: 100vw;
+    margin: auto;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    border-bottom: 0.5px solid white;
+    padding: 20px 0;
+}
+
+.contact2,
+.contact3 {
+    text-align: center;
+
+}
+
+.footer-contact p {
+    color: white;
+    font-weight: 600;
+}
+
+.contact2 p {
+    color: rgb(137, 184, 137);
+}
+
+footer h3 {
+    text-align: center;
+    color: rgb(125, 154, 125);
+    padding-top: 60px;
+}
+
+
+
+
+/* ******* social icon *********** */
+.social-icons {
+    position: fixed;
+    top: 50%;
+    right: 2px;
+    transform: translateY(-50%);
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    z-index: 1000;
+}
+
+.social-icons .icon {
+    font-size: 35px;
+    color: rgb(88, 135, 88);
+}
+
+.social-icons .icon:hover {
+
+    color: rgb(138, 158, 138);
+}
+
+.footer-m{
+    display: none;
+}
+
+@media screen and (max-width:900px) {
+    .card-person {
+        width: 70%;
+        height: 300px;
+        border-radius: 10px;
+        transition: transform 0.2s;
+        position: relative;
+    }
+
+    .card-news1 img {
+        clip-path: none;
+        position: relative;
+
+        height: 100%;
+        transition: transform 0.2s;
+    }
+
+    .card-news1 {
+        width: 90vw;
+        height: auto;
+        margin: auto;
+    }
+
+    .card-news1 .img-news2 {
+        clip-path: none;
+        position: relative;
+    }
+
+    .social-card {
+        width: 90vw;
+        margin: auto;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        gap: 30px;
+        margin-top: 60px;
+
+    }
+
+    .social {
+        width: 50%;
+        border: 1px solid black;
+        border-radius: 5px;
+        background-color: white;
+        text-align: center;
+        padding: 10px;
+    }
+
+    .div-reverse {
+        flex-direction: column-reverse;
+    }
+
+    footer{
+        display: none;
+    }
+
+    .footer-m {
+        display: block;
+        max-width: 100vw;
+        padding: 70px 0;
+        background-color: rgb(79, 79, 79);
+        height: auto;
+    }
+
+    .one-m {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        padding: 20px 0;
+        border-bottom: 0.5px solid white;
+    }
+
+    .one-m p {
+        text-align: center;
+    }
+
+    .contact1-m,
+    .contact2-m,
+    .contact3-m {
+        margin-top: 20px;
+    }
+
+    .contact1-m p,
+    .contact3-m p {
+        color: white;
+    }
+
+    .contact2-m p {
+        color: rgb(137, 184, 137);
+    }
+
+    .one-m div {
+        margin-bottom: 10px;
+    }
+
+    .footer-m h3 {
+        text-align: center;
+        color: rgb(125, 154, 125);
+        padding-top: 60px;
+    }
+
+
+}
